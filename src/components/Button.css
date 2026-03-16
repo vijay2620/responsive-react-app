@@ -21,7 +21,7 @@
     color: var(--primary);
     padding: 8px 20px;
     border: 1px solid var(--primary);
-    transition: ;
+    transition: all 0.3s ease-out;
 }
 
 .btn-medium {
